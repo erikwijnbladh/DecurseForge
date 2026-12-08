@@ -1,0 +1,152 @@
+[
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:100547",
+        "name": "Plater Nameplates",
+        "version": "Plater-v664",
+        "artifact": "9628184",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/185/556/256/256/636828401320016782.png",
+        "source": {
+          "CurseForge": 100547
+        },
+        "folders": []
+      },
+      "author": "Terciob",
+      "summary": "Highly customizable nameplate with support to scripts and animations.",
+      "page": "https://www.curseforge.com/wow/addons/plater-nameplates",
+      "download": {
+        "Direct": "https://edge.forgecdn.net/files/9628/184/Plater-v664.zip"
+      }
+    },
+    "previous": "Plater-v663",
+    "previous_id": "9438179"
+  },
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:61284",
+        "name": "Details! Damage Meter",
+        "version": "Details.20261207.15467.172",
+        "artifact": "10121027",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/109/996/256/256/636383851490858804.png",
+        "source": {
+          "CurseForge": 61284
+        },
+        "folders": []
+      },
+      "author": "Terciob",
+      "summary": "Complete combat analysis, gathering damage, healing, and other importante stuff.",
+      "page": "https://www.curseforge.com/wow/addons/details",
+      "download": {
+        "Browser": {
+          "url": "https://www.curseforge.com/wow/addons/details/download/10121027",
+          "filename": "Details-Details.20261207.15467.172.zip"
+        }
+      }
+    },
+    "previous": "Details.20261206.15465.172",
+    "previous_id": "10096660"
+  },
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:3358",
+        "name": "DBM - Deadly Boss Mods (DBM-Core)",
+        "version": "12.1.26",
+        "artifact": "9840002",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/199/661/256/256/636908483866103322.png",
+        "source": {
+          "CurseForge": 3358
+        },
+        "folders": []
+      },
+      "author": "MysticalOS",
+      "summary": "A Swiss Army knife that gives you fight info & tools for dungeons & raids. Supporting  Midnight, Forever, Mists of Pandaria, Wrath Titan, Burning Crusade, Vanilla.",
+      "page": "https://www.curseforge.com/wow/addons/deadly-boss-mods",
+      "download": {
+        "Browser": {
+          "url": "https://www.curseforge.com/wow/addons/deadly-boss-mods/download/9840002",
+          "filename": "DBM-Core-12.1.26.zip"
+        }
+      }
+    },
+    "previous": "12.1.26",
+    "previous_id": "9840002"
+  },
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:1592",
+        "name": "Bagnon",
+        "version": "12.1.16",
+        "artifact": "10022794",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/647/705/256/256/638048338012580367.png",
+        "source": {
+          "CurseForge": 1592
+        },
+        "folders": []
+      },
+      "author": "jaliborc",
+      "summary": "See your inventory, bank, guild and alts from anywhere",
+      "page": "https://www.curseforge.com/wow/addons/bagnon",
+      "download": {
+        "Browser": {
+          "url": "https://www.curseforge.com/wow/addons/bagnon/download/10022794",
+          "filename": "Bagnon-12.1.16.zip"
+        }
+      }
+    },
+    "previous": "12.1.16",
+    "previous_id": "10022794"
+  },
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:6124",
+        "name": "Auctionator",
+        "version": "359",
+        "artifact": "10115300",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/1403/232/256/256/638909541952729618.png",
+        "source": {
+          "CurseForge": 6124
+        },
+        "folders": []
+      },
+      "author": "plusmouse",
+      "summary": "Makes it easier to use the auction house and track the value of items",
+      "page": "https://www.curseforge.com/wow/addons/auctionator",
+      "download": {
+        "Browser": {
+          "url": "https://www.curseforge.com/wow/addons/auctionator/download/10115300",
+          "filename": "Auctionator-359.zip"
+        }
+      }
+    },
+    "previous": "359",
+    "previous_id": "10115300"
+  },
+  {
+    "offer": {
+      "addon": {
+        "id": "cf:279257",
+        "name": "Raider.IO Mythic Plus, Raid Progress, and Recruitment",
+        "version": "v202612080600",
+        "artifact": "10131138",
+        "icon": "https://media.forgecdn.net/avatars/thumbnails/497/793/256/256/637814777688250976.png",
+        "source": {
+          "CurseForge": 279257
+        },
+        "folders": []
+      },
+      "author": "TheFakeJah",
+      "summary": "This companion addon for Raider.IO shows Mythic Plus scores, Raid Progress, and Recruitment status when hovering over players.",
+      "page": "https://www.curseforge.com/wow/addons/raiderio",
+      "download": {
+        "Direct": "https://edge.forgecdn.net/files/10131/138/RaiderIO-v202612080600.zip"
+      }
+    },
+    "previous": "v202612080600",
+    "previous_id": "10131138"
+  }
+]
